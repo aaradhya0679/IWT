@@ -1,11 +1,9 @@
 STYLEHUB – CLASSROOM WEBSITE
-Created for Sharnjot Singh
+Created by Aaradhya Gupta & Sharnjot Singh
 
 HOW TO OPEN
-1. Extract the ZIP file completely.
-2. Open index.html in Chrome, Safari or another web browser.
-3. To show the code, open the extracted folder in VS Code.
-4. Show index.html and style.css. The bootstrap/ and images/ folders contain supporting assets; you do not need to explain their source code.
+1. Open the deployed link. 
+https://stylehub-beta.vercel.app/
 
 The site works offline. Bootstrap 5.3.6 is included locally (MIT license, license notice retained in the stylesheet). The product images are original vector illustrations, not actual product photos. Prices and measurements are illustrative. This is not a real online store. The enquiry form validates fields but has no server or database and only the non-personal enquiry type can appear in the URL. No custom JavaScript is used.
 
